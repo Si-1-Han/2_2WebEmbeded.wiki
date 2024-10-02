@@ -32,3 +32,36 @@ https://github.com/user-attachments/assets/077ab738-111d-462d-b332-6c0ff1c35057
 
 
 
+### PullUp 실습
+
+
+https://github.com/user-attachments/assets/b19984f8-4bf4-4f5e-a3de-2b637e14dae8
+
+
+### PullDown 실습
+
+```python
+
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
+
+led = LED(21)
+switch = Button(20)
+pulldown = LED(16)
+
+while True:
+    pulldown.off()
+    sleep(0.5)
+    
+    if switch.is_pressed:
+        led.off()
+        print("switch: off")
+    else:
+        led.on()
+        print("switch: on")
+```
+
+https://github.com/user-attachments/assets/3d3c3c61-b12f-4548-8511-030408513a83
+
+
