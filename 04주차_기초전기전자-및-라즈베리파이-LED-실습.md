@@ -5,7 +5,265 @@
 ---
 # 리눅스 명령어
 
+## 라즈베리파이 환경 설정
 
+명령어: sudo raspi-config
+
+설명: 라즈베리파이의 설정 메뉴를 열어 시스템 환경을 설정합니다.
+
+사용 예:
+
+  sudo raspi-config
+
+## 시스템 재부팅 및 종료
+
+명령어: sudo reboot, sudo shutdown -r now, sudo halt
+
+설명: 라즈베리파이 운영체제를 재부팅하거나 종료하는 명령어
+
+
+사용 예:
+  sudo reboot           # 재부팅
+
+  sudo shutdown -r now  # 재부팅 (즉시)
+
+  sudo halt             # 종료
+
+  sudo shutdown -h now  # 종료 (즉시)
+
+## 패키지 업데이트 및 업그레이드
+
+명령어: sudo apt update, sudo apt upgrade
+
+설명: 패키지 리스트를 업데이트하고, 패키지를 최신 버전으로 업그레이드합니다.
+
+사용 예:
+
+  sudo apt update      # 패키지 리스트 업데이트
+
+  sudo apt upgrade     # 패키지 업그레이드
+
+## 패키지 설치
+
+명령어: sudo apt-get install
+
+설명: 새로운 패키지를 설치합니다.
+
+사용 예:
+
+  sudo apt-get install 패키지이름
+
+  sudo apt-get install scrot   # 예: 스크린샷 도구 설치
+
+## ls
+
+명령어: ls
+
+설명: 현재 디렉토리의 파일과 디렉토리 목록을 출력
+
+사용 예:
+
+  ls
+
+  ls -l   # 상세 정보 출력
+
+## cd
+
+명령어: cd
+
+설명: 디렉토리 변경
+
+사용 예:
+
+  cd /home/pi  # 홈 디렉토리로 이동
+
+  cd ..        # 상위 디렉토리로 이동
+
+## pwd
+
+명령어: pwd
+
+설명: 현재 디렉토리 경로 출력
+
+사용 예:
+
+  pwd
+
+## mkdir
+
+명령어: mkdir
+
+설명: 새 디렉토리 생성
+
+사용 예:
+
+  mkdir test
+
+## rm
+
+명령어: rm
+
+설명: 파일 또는 디렉토리 삭제
+
+사용 예:
+
+  rm file.txt          # 파일 삭제
+
+  rm -r directory/     # 디렉토리 삭제
+
+## touch
+
+명령어: touch
+
+설명: 빈 파일 생성 또는 파일 수정 시간 업데이트
+
+사용 예:
+
+  touch newfile.txt
+
+## cp
+
+명령어: cp
+
+설명: 파일 또는 디렉토리 복사
+
+사용 예:
+
+  cp source.txt destination.txt
+
+## mv
+
+명령어: mv
+
+설명: 파일 또는 디렉토리 이동 또는 이름 변경
+
+사용 예:
+
+  mv oldname.txt newname.txt
+
+  mv file.txt /home/pi/destination/
+
+## cat
+
+명령어: cat
+
+설명: 파일 내용을 출력
+
+사용 예:
+
+  cat file.txt
+
+## nano
+
+명령어: nano
+
+설명: 텍스트 편집기 실행
+
+사용 예:
+
+  nano file.txt
+
+## echo
+
+명령어: echo
+
+설명: 문자열 출력 또는 파일에 내용 추가
+
+사용 예:
+
+  echo "Hello World!"
+
+  echo "New Line" >> file.txt
+
+## df
+
+명령어: df
+
+설명: 파일 시스템의 디스크 공간 사용량 확인
+
+사용 예:
+
+  df -h
+
+## du
+
+명령어: du
+
+설명: 디렉토리와 파일의 크기 확인
+
+사용 예:
+
+  du -sh
+
+## ps
+
+명령어: ps
+
+설명: 실행 중인 프로세스 목록 확인
+
+사용 예:
+
+  ps aux
+
+## top
+
+명령어: top
+
+설명: 실시간 시스템 성능 및 프로세스 모니터링
+
+사용 예:
+
+  top
+
+## chmod
+
+명령어: chmod
+
+설명: 파일 또는 디렉토리의 권한 변경
+
+사용 예:
+
+  chmod 755 file.txt
+
+## chown
+
+명령어: chown
+
+설명: 파일 또는 디렉토리의 소유자 변경
+
+사용 예:
+
+  chown user:group file.txt
+
+## grep
+
+명령어: grep
+
+설명: 파일에서 특정 문자열 검색
+
+사용 예:
+
+  grep "pattern" file.txt
+
+## find
+
+명령어: find
+
+설명: 특정 조건에 맞는 파일이나 디렉토리 검색
+
+사용 예:
+
+  find /home/pi -name "file.txt"
+
+## exit
+
+명령어: exit
+
+설명: 현재 세션 종료
+
+사용 예:
+
+  exit
 
 ---
 # 라즈베리파이에서의 파이썬 사용
