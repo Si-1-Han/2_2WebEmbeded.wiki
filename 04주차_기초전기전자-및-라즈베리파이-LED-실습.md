@@ -1,5 +1,6 @@
 # 기초전기전자 개념
 
+![image](https://github.com/user-attachments/assets/e20eaeed-8098-4b25-9630-fdc1d7dbef3a)
 
 
 ---
