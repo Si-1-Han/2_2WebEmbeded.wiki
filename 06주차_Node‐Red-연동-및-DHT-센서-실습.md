@@ -119,5 +119,16 @@ Node-RED 팔레트에서 **iiot2k/node-red-gpiox** 를 Install합니다.
 
 ![image](https://github.com/user-attachments/assets/00e24fe4-c39c-445b-b1c5-4fd6a72aa2e2)
 
+## 실습 결과
+
+https://github.com/user-attachments/assets/835e018d-ad53-4407-8521-0cc566b47fa7
+
+1(ON) 신호를 Inject 시 :
+
+![image](https://github.com/user-attachments/assets/d03d4197-fd01-4bb9-89b8-68e3098eb045)
+
+0(ON) 신호를 Inject 시 : 
+
+![image](https://github.com/user-attachments/assets/f95a022e-8d0c-4e15-8fb0-9857ade4d811)
 
 
