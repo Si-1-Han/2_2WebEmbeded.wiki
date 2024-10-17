@@ -86,3 +86,38 @@ cd libgpiod
 여기서부터 진행에 차질이 생겨, 돌아오는 강의 시간에 문제를 해결 할 예정이다.
 
 
+---
+# Node-Red
+
+최신 버전의 Node.js와 Node-RED 파일을 라즈베리 파이 내부의 프롬프트 창에서 다운로드한다.
+
+```Linux
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
+```
+
+최신 버전의 Node-RED가 설치 완료되었다.
+
+![image](https://github.com/user-attachments/assets/9e708f7d-40da-4454-ab4a-fbd2ae1baad6)
+
+프롬프트 창에 ```Linux node-red``` 를 입력하면 여러 정보들을 출력하는데, 그 중에서 현재 사용 중인 서버의 정보를 사용한다.
+
+![image](https://github.com/user-attachments/assets/6f88c2a7-6bc5-4bc0-9a7e-1fe5eab17365)
+
+위의 서버 주소에 들어가서 Node-RED 다운로드 시 설정했던 UserName과 Password를 입력하면 Node-RED 실행이 가능하다.
+
+![image](https://github.com/user-attachments/assets/f085a927-e3ec-40fd-abc4-f4833400c558)
+
+아래의 
+```Linux
+cd ~/.node-red
+npm install node-red-node-pi-gpio
+```
+
+![image](https://github.com/user-attachments/assets/cdb9688d-3abf-48fb-bed5-71b09597cad2)
+
+Node-RED 팔레트에서 **iiot2k/node-red-gpiox** 를 Install합니다.
+
+![image](https://github.com/user-attachments/assets/00e24fe4-c39c-445b-b1c5-4fd6a72aa2e2)
+
+
+
