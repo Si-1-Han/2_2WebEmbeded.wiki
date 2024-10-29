@@ -98,10 +98,20 @@ wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/m
 sudo -E env PATH=$PATH python3 raspi-blinka.py
 ```
 
+Blinka 설치가 완료되었다면 아래 코드를 입력하여 가상 환경을 재구축하고 adafruit-circuitpython-dht 를 설치해 준다.
 
+![image](https://github.com/user-attachments/assets/2231f49e-522b-4113-add9-f7a9af37777a)
+
+이제 실습 준비가 완료되었다.
 
 ### 해결 결과
 
+아래 코드를 입력하여 simpletest.py 코드를 실행시켜주면 온습도 센서로부터 결괏값을 얻을 수 있다.
+
+```Linux
+cd Adafruit_Python_DHT
+python3 simpletest.py
+```
 
 ![image](https://github.com/user-attachments/assets/300849a0-0bff-42a2-99d6-ff24580a8e02)
 
