@@ -85,6 +85,19 @@ cd libgpiod
 
 ### 오류 해결
 
+[라즈베리파이](Blinka 설치https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi)
+
+가상 환경을 설정해주고 raspi-blinka를 다운로드해준다.
+
+```Linux
+sudo apt install python3-venv
+python3 -m venv env --system-site-packages
+source env/bin/activate
+pip3 install --upgrade adafruit-python-shell
+wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py
+sudo -E env PATH=$PATH python3 raspi-blinka.py
+```
+
 
 
 ### 해결 결과
