@@ -83,8 +83,14 @@ cd libgpiod
 
 ![image](https://github.com/user-attachments/assets/a45be64b-04d5-4155-a9a7-1bb4c67fc554)
 
-여기서부터 진행에 차질이 생겨, 돌아오는 강의 시간에 문제를 해결 할 예정이다.
+### 오류 해결
 
+
+
+### 해결 결과
+
+
+![image](https://github.com/user-attachments/assets/300849a0-0bff-42a2-99d6-ff24580a8e02)
 
 ---
 # Node-Red
@@ -115,7 +121,7 @@ npm install node-red-node-pi-gpio
 
 ![image](https://github.com/user-attachments/assets/cdb9688d-3abf-48fb-bed5-71b09597cad2)
 
-Node-RED 팔레트에서 **iiot2k/node-red-gpiox** 를 Install합니다.
+Node-RED 팔레트에서 **iiot2k/node-red-gpiox** 를 Install한다.
 
 ![image](https://github.com/user-attachments/assets/00e24fe4-c39c-445b-b1c5-4fd6a72aa2e2)
 
