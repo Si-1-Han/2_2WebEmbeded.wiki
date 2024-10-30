@@ -132,4 +132,4 @@ use raspi_dht11
 
 ![image](https://github.com/user-attachments/assets/57ff86e2-82f2-466b-ab04-610070549e52)
 
-* 이 이후의 내용은 강의 영상이 잘린 관계로 추후에 보강한다.
+* 이 이후의 내용은 강의 영상이 누락된 관계로 추후에 보강한다.
