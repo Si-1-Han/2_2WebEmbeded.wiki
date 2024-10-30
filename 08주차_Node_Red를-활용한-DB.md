@@ -72,5 +72,15 @@ create user 'username' identified by 'password';
 > 아래 코드를 입력하여 생성한 유저에게 권한을 부여한다.
 
 ```Linux
-
+grant all privileges on raspi_dht11.* to 'Si-1-Han'@'%';
 ```
+
+![image](https://github.com/user-attachments/assets/6f730465-f409-444e-898e-c3d83755f7dd)
+
+> 유저 로그인과 DB 접속을 확인한다.
+
+```Linux
+exit
+sudo mysql
+```
+![image](https://github.com/user-attachments/assets/7b9747e2-a10c-4376-9cfb-9093d5fc4e04)
