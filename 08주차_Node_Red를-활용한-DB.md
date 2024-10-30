@@ -81,6 +81,8 @@ grant all privileges on raspi_dht11.* to 'Si-1-Han'@'%';
 
 ```Linux
 exit
-sudo mysql
+sudo mysql -u Si-1-Han -p
+
+use raspi_dht11
 ```
 ![image](https://github.com/user-attachments/assets/7b9747e2-a10c-4376-9cfb-9093d5fc4e04)
