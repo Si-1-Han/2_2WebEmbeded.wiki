@@ -1,6 +1,19 @@
 # MariaDB
 
-> 해당 코드를 입력하여 Maria DB를 다운로드 받는다.
+![image](https://github.com/user-attachments/assets/e8d27740-e377-4992-9b29-584a5ed067b8)
+
+## Maria DB의 특징
+
+* 데이터와 테이블 정의 파일(.frm) 파일이 바이너리 호환이 된다.
+* 모든 클라이언트 API, 프로토콜 그리고 구조가 동일하다.
+* 모든 파일이름과 바이너리, 경로, 포트, 소켓 그리고 기타 등등이 동일하다.
+* 모든 MySQL 커넥터(PHP, Perl, 파이썬, 자바, .NET, MyODBC, Ruby, MySQL C 코넥터 등)가 마리아 DB와 동일하게 작동한다.
+
+
+
+## DB 실습
+
+> 아래 코드를 입력하여 Maria DB를 다운로드 받는다.
 
 ```Linux
 sudo apt-get install mariadb-server
