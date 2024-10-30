@@ -1,1 +1,46 @@
-ㅇ
+# MariaDB
+
+> 해당 코드를 입력하여 Maria DB를 다운로드 받는다.
+
+```Linux
+sudo apt-get install mariadb-server
+```
+
+![image](https://github.com/user-attachments/assets/43ffe83f-036d-4872-b9bd-943d2924fe39)
+
+>  아래 코드를 입력하여 mysql 서비스를 시작한다.
+
+```Linux
+sudo service mysql start
+sudo service mysql status
+```
+
+![image](https://github.com/user-attachments/assets/5b0bebd2-9278-475b-8cfd-cda60a741270)
+
+초록색 **active (running)** 이 출력되면 서비스가 정상적으로 실행되는 것이다.
+
+> 아래 코드를 입력하여 mysql의 root에 접속한다. Enter password: 가 출력되면 엔터키를 눌러 무시하고 접속할 수 있다.
+
+```Linux
+sudo mysql -u root -p
+```
+![image](https://github.com/user-attachments/assets/d517dca8-a058-4207-9921-eca3698707a7)
+
+> 아래 코드를 입력하여 현재 저장된 데이터베이스의 목록을 호출한다.
+
+```Linux
+show databases;
+```
+![image](https://github.com/user-attachments/assets/7198eef5-d63d-4ff2-8285-ff6d52ef75d5)
+
+>이중에 raspi_dht11이 없다면 새로운 database를 만들어야 한다.
+
+> 아래 코드를 입력하여 raspi_dht11 데이터베이스를 만들고 해당 데이터베이스를 사용해준다.
+
+```Linux
+create database raspi_dht11
+character set utf8 collate utf8_general_ci;
+use raspi_dht11
+```
+
+![image](https://github.com/user-attachments/assets/2544349c-4117-44ac-a86c-a020e40162a8)
