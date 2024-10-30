@@ -1,4 +1,53 @@
-# DHT11
+# 기본 정보
+
+## DHT11
+
+![image](https://github.com/user-attachments/assets/c21a26c5-6879-42c4-b8bb-8f9cacaf67fb)
+
+* 3핀 온습도 센서 모듈로, 각각의 핀이 Vcc, Data, Ground의 역할을 수행한다.
+
+### 사양
+
+* 작동 전압: 3.5V ~ 5.5V
+* 동작 전류 : 0.3mA(측정), 60uA(대기)
+* 출력 : 직렬 데이터
+* 온도 범위: 0°C ~ 50°C
+* 습도 범위: 20% ~ 90%
+* 해상도: 온도와 습도는 모두 16비트
+* 정확도: ±1°C 및 ±1%
+
+> Vcc : Power supply 3.5V to 5.5V
+>
+> Data : Outputs both Temperature and Humidity through serial Data
+>
+> Ground : Connected to the ground of the circuit
+
+![image](https://github.com/user-attachments/assets/916c1331-1b61-4bac-8db1-e0862355a108)
+
+데이터 핀은 MCU의 I/O 핀에 연결되고 5K 풀업 저항이 사용된다. 이 데이터 핀은 온도와 습도 값을 직렬 데이터로 출력한다. DHT11는 Arduino와 통신 가능한 라이브러리가 존재한다.
+
+다른 MCU와 통신하려고 한다면 아래와 같은 과정을 거친다. 데이터 핀에서 출력되는 순서는 8비트 습도 정수 데이터 + 8비트 습도 10진수 데이터 + 8비트 온도 정수 데이터 + 8비트 실수 온도 데이터 + 8비트 패리티 비트인데, DHT11 모듈에 이러한 데이터를 보내라고 요청하려면 I/O 핀을 잠시 낮게 만든 다음 아래 타이밍 다이어그램에 표시된 대로 높게 유지해야 한다.
+
+![image](https://github.com/user-attachments/assets/639a3f69-8465-4795-8018-7c2d7400cb05)
+
+### 응용 방향
+
+* 온습도 측정
+* 지역 날씨 관측
+* 자동 온도 조절
+* 환경 모니터링
+
+
+## Node-Red
+
+![image](https://github.com/user-attachments/assets/24cb7675-0286-4553-8dc3-93d2d47397d7)
+
+* Node-RED(노드 레드)는 하드웨어 장치들, API, 온라인 서비스를 사물인터넷의 일부로 와이어링(배선화)시키기 위해 본래 IBM이 개발한 시각 프로그래밍을 위한 플로우 기반 개발 도구이다.
+* Node-RED는 브라우저 기반 플로 편집기를 제공하므로 자바스크립트 함수를 개발하는데 사용할 수 있으며, 애플리케이션의 요소들은 재사용을 위해 저장하거나 공유할 수 있다. 런타임은 Node.js 위에서 개발되어 있다. Node-RED에서 만든 플로는 JSON을 사용하여 저장된다. 버전 0.14 이후 MQTT 노드들은 적절하게 구성된 TLS 연결을 만들 수 있다.
+
+---
+
+# DHT11 센서 모듈을 활용한 온습도 측정
 
 ## python3, pip 설치하기
 
