@@ -113,4 +113,10 @@ use raspi_dht11
 
 ![image](https://github.com/user-attachments/assets/c5d475c5-9291-4905-b7d5-6fed11836716)
 
+# DB활용
 
+* mysql을 install해서 아래와 같이 설정한다.
+
+![image](https://github.com/user-attachments/assets/57ff86e2-82f2-466b-ab04-610070549e52)
+
+* 이 이후의 내용은 강의 영상이 잘린 관계로 추후에 보강한다.
