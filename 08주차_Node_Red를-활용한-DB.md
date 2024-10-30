@@ -69,3 +69,8 @@ create user 'username' identified by 'password';
 ```
 ![image](https://github.com/user-attachments/assets/dc24dcfa-7df8-4fd8-a5f0-71775caf1399)
 
+> 아래 코드를 입력하여 생성한 유저에게 권한을 부여한다.
+
+```Linux
+
+```
