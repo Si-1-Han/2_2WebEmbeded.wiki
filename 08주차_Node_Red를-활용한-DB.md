@@ -58,3 +58,14 @@ humidity float);
 
 ![image](https://github.com/user-attachments/assets/59810d92-81e3-4550-833b-cc34da487df7)
 
+> show tables 를 입력하면 만들어진 테이블을 확인할 수 있다.
+
+![image](https://github.com/user-attachments/assets/c9f0a86d-b96f-4c65-9d57-cb7f11a9d71c)
+
+> 아래 코드를 입력하여 유저를 생성해준다.
+
+```Linux
+create user 'username' identified by 'password';
+```
+![image](https://github.com/user-attachments/assets/dc24dcfa-7df8-4fd8-a5f0-71775caf1399)
+
