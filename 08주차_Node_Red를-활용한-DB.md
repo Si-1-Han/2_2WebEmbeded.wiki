@@ -86,3 +86,31 @@ sudo mysql -u Si-1-Han -p
 use raspi_dht11
 ```
 ![image](https://github.com/user-attachments/assets/7b9747e2-a10c-4376-9cfb-9093d5fc4e04)
+
+# Node-Red를 활용한 DHT-11 실습
+
+* 회로도
+
+* DHT11 핀은 7로 설정한다.
+
+![image](https://github.com/user-attachments/assets/a764daea-de39-4653-99bf-68e4def547e1)
+
+* 온도(섭씨)를 출력하는 Gauge이다.
+
+![image](https://github.com/user-attachments/assets/b03c0793-4f7b-4a72-a274-025751ba54eb)
+
+* 습도(%)를 출력하는 Gauge이다.
+
+![image](https://github.com/user-attachments/assets/0f4bccbd-7d0e-4049-b7c5-daf1b34811b9)
+
+* humidity Gauge에 값을 전달하고 리턴하는 함수이다.
+
+![image](https://github.com/user-attachments/assets/c83f0676-bc2c-4125-beaf-70ee25b1df7c)
+
+* 실행 결과는 Node-Red Dashboard를 통해 확인 가능하다.
+
+> localhost:1880/ui 를 URL에 입력하면 Dashboard를 불러올 수 있다.
+
+![image](https://github.com/user-attachments/assets/c5d475c5-9291-4905-b7d5-6fed11836716)
+
+
