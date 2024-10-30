@@ -34,7 +34,7 @@ show databases;
 ![image](https://github.com/user-attachments/assets/7198eef5-d63d-4ff2-8285-ff6d52ef75d5)
 
 >이중에 raspi_dht11이 없다면 새로운 database를 만들어야 한다.
-
+>
 > 아래 코드를 입력하여 raspi_dht11 데이터베이스를 만들고 해당 데이터베이스를 사용해준다.
 
 ```Linux
@@ -44,3 +44,17 @@ use raspi_dht11
 ```
 
 ![image](https://github.com/user-attachments/assets/2544349c-4117-44ac-a86c-a020e40162a8)
+
+> 아래 코드를 입력하여 테이블을 생성해 준다.
+
+```Linux
+create table collect_data(
+sensor varchar(30) not null,
+collect_time datetime not null,
+temp_c float,
+temp_f float,
+humidity float);
+```
+
+![image](https://github.com/user-attachments/assets/59810d92-81e3-4550-833b-cc34da487df7)
+
