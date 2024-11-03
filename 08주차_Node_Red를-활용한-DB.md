@@ -133,10 +133,10 @@ use raspi_dht11
 위에서 collect_data 테이블을 생성했으니 이를 살짝 변경 할 것이다.
 
 ```Linux
-INSERT INTO collect_data VALUES(
+INSERT INTO collect_data VALUES('dht11','2024-11-03 15:12:14',27.4,77,50);
 ```
 
-<img src="https://github.com/user-attachments/assets/e8ef2a54-aa16-4e0e-9e01-000a2c94bd7f" width="600" height="400/>
+<img src="https://github.com/user-attachments/assets/e8ef2a54-aa16-4e0e-9e01-000a2c94bd7f" width="600" height="400"/>
 
 
 ## 노드 구성
