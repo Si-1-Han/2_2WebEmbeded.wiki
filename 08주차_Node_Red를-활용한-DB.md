@@ -171,5 +171,17 @@ use raspi_dht11
 <img src="https://github.com/user-attachments/assets/3492d4c0-0002-4a89-88e6-ee7d8664cbf1" width="400" height="400"/>
 
 ```python
+var sensor = "'" + msg.topic+"'"; 
+
+var timezoneOffset = new Date().getTimezoneOffset() * 60000; 
+var timezoneDate = new Date(Date.now() - timezoneOffset);
+var time = timezoneDate.toISOString().slice(0, 19).replace('T', ' ');
+
+var temp_c = msg.payload;
+var temp_f = temp_c * (9/5) +32;
+var humid = msg.humidity;
+msg.topic="INSERT INTO collect_data (`sensor_id`,`temp_c`,`temp_f`,`humidity`,`time`)";
+msg.topic=msg.topic+"VALUES("+sensor+",\'"+temp_c+"\'"+",\'"+temp_f+"\'"+",\'"+humid+"\'"+",\'"+time+"\'"+")";
+return msg;
 
 ```
