@@ -152,6 +152,21 @@ ALTER TABLE collect_data CHANGE COLUMN sensor sensor_id varchar(30);
 
 <img src="https://github.com/user-attachments/assets/01fad656-4bee-4612-ba80-35983adb8249" width="600" height="100"/>
 
+* 다음 명령어를 실행해서 time column의 순서를 humidity column 뒤로 보내준다.
+
+```Linux
+ALTER TABLE collect_data MODIFY COLUMN time datetime AFTER humidity;
+```
+
+<img src="https://github.com/user-attachments/assets/8bacd7f3-fe57-4845-9133-94eda89cb7de" width="600" height="100"/>
+
+* describe collect_data; 를 명령하면 현재 테이블의 속성을 확인할 수 있다.
+
+<img src="https://github.com/user-attachments/assets/2f82a948-7b18-4738-b0c7-73178a2f8743" width="500" height="150"/>
+
+* 위에서 넣은 데이터도 바뀐 column에 맞게 출력된다.
+
+<img src="https://github.com/user-attachments/assets/0ceff91b-5000-4356-b6e9-b80a0de44c4d" width="500" height="150"/>
 
 
 ## 노드 구성
