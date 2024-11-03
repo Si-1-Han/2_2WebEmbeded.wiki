@@ -136,7 +136,22 @@ use raspi_dht11
 INSERT INTO collect_data VALUES('dht11','2024-11-03 15:12:14',27.4,77,50);
 ```
 
+> SELECT * FROM collect_data; 를 입력하면 넣어진 정보를 확인할 수 있다.
+
 <img src="https://github.com/user-attachments/assets/e8ef2a54-aa16-4e0e-9e01-000a2c94bd7f" width="600" height="400"/>
+
+
+* 다음 명령어를 실행해서 column명을 수정해준다.
+
+```Linux
+ALTER TABLE collect_data CHANGE COLUMN collect_time time DATETIME;
+ALTER TABLE collect_data CHANGE COLUMN sensor sensor_id varchar(30);
+```
+
+<img src="https://github.com/user-attachments/assets/0ac9e66d-c510-4d64-b668-2ee6446f79cd" width="600" height="100"/>
+
+<img src="https://github.com/user-attachments/assets/01fad656-4bee-4612-ba80-35983adb8249" width="600" height="100"/>
+
 
 
 ## 노드 구성
