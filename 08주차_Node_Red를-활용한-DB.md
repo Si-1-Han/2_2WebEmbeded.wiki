@@ -110,26 +110,43 @@ use raspi_dht11
 
 * 온도(섭씨)를 출력하는 Gauge이다.
 
-![image](https://github.com/user-attachments/assets/b03c0793-4f7b-4a72-a274-025751ba54eb)
+<img src="https://github.com/user-attachments/assets/b03c0793-4f7b-4a72-a274-025751ba54eb" width="400" height="400"/>
 
 * 습도(%)를 출력하는 Gauge이다.
 
-![image](https://github.com/user-attachments/assets/0f4bccbd-7d0e-4049-b7c5-daf1b34811b9)
+<img src="https://github.com/user-attachments/assets/0f4bccbd-7d0e-4049-b7c5-daf1b34811b9" width="400" height="400"/>
 
 * humidity Gauge에 값을 전달하고 리턴하는 함수이다.
 
-![image](https://github.com/user-attachments/assets/c83f0676-bc2c-4125-beaf-70ee25b1df7c)
+<img src="https://github.com/user-attachments/assets/c83f0676-bc2c-4125-beaf-70ee25b1df7c" width="400" height="400"/>
 
 * 실행 결과는 Node-Red Dashboard를 통해 확인 가능하다.
 
 > localhost:1880/ui 를 URL에 입력하면 Dashboard를 불러올 수 있다.
 
-![image](https://github.com/user-attachments/assets/c5d475c5-9291-4905-b7d5-6fed11836716)
+<img src="https://github.com/user-attachments/assets/c5d475c5-9291-4905-b7d5-6fed11836716" width="400" height="400"/>
 
 # DB활용
 
-* mysql을 install해서 아래와 같이 설정한다.
+* 우선 pallete에서 node-red-node-mysql 또는 node-red-node-mysql-test를 설치한다. 나는 전자가 충돌해서 후자로 진행했다.
 
-![image](https://github.com/user-attachments/assets/57ff86e2-82f2-466b-ab04-610070549e52)
+<img src="https://github.com/user-attachments/assets/28e406f5-986b-41d1-b5d8-af562d8e69b8" width="400" height="400"/>
 
-* 이 이후의 내용은 강의 영상이 누락된 관계로 추후에 보강한다.
+* mysql 노드를 꺼내준 뒤 다음과 같이 설정해준다.
+
+<img src="https://github.com/user-attachments/assets/fceb54ec-2621-4c66-84c2-c060df70a2df" width="400" height="400"/>
+
+* 그 다음으로, 위에서 사용한 DHT11 센서를 활용해 줄 것이다.
+
+<img src="https://github.com/user-attachments/assets/7c064ef0-3c89-4d04-960e-c3395ef04815" width="400" height="400"/>
+
+> Sensor model : DHT11
+>
+> Pin numbering : BCM GPIO
+>
+> Pin number : 4
+
+
+
+## 노드 구성
+
