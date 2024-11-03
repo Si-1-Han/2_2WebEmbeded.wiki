@@ -128,6 +128,12 @@ use raspi_dht11
 
 # DB활용
 
+## MariaDB 추가 설정
+
+
+
+## 노드 구성
+
 * 우선 pallete에서 node-red-node-mysql 또는 node-red-node-mysql-test를 설치한다. 나는 전자가 충돌해서 후자로 진행했다.
 
 <img src="https://github.com/user-attachments/assets/28e406f5-986b-41d1-b5d8-af562d8e69b8" width="400" height="400"/>
@@ -135,6 +141,18 @@ use raspi_dht11
 * mysql 노드를 꺼내준 뒤 다음과 같이 설정해준다.
 
 <img src="https://github.com/user-attachments/assets/fceb54ec-2621-4c66-84c2-c060df70a2df" width="400" height="400"/>
+
+> User : Si-1-Han
+>
+> Password : ***
+>
+> Database : raspi_dht11
+
+* 설정이 완료되면 Deploy 버튼을 클릭해 정상적으로 연결되었는지 확인해 준다.
+
+<img src="https://github.com/user-attachments/assets/ddba967f-df92-40b0-8454-ee700ff84d8f" width="400" height="400"/>
+
+> 정상적으로 연결되었다.
 
 * 그 다음으로, 위에서 사용한 DHT11 센서를 활용해 줄 것이다.
 
@@ -146,7 +164,12 @@ use raspi_dht11
 >
 > Pin number : 4
 
+* 마지막으로, function을 설정해 줄 것이다.
 
+* function 노드에는 INSERT 쿼리를 작성하여 DB에 전달하는 코드를 담아 줄 예정이다.
 
-## 노드 구성
+<img src="https://github.com/user-attachments/assets/3492d4c0-0002-4a89-88e6-ee7d8664cbf1" width="400" height="400"/>
 
+```python
+
+```
