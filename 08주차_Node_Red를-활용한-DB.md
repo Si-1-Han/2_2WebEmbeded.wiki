@@ -130,6 +130,13 @@ use raspi_dht11
 
 ## MariaDB 추가 설정
 
+위에서 collect_data 테이블을 생성했으니 이를 살짝 변경 할 것이다.
+
+```Linux
+INSERT INTO collect_data VALUES(
+```
+
+<img src="https://github.com/user-attachments/assets/e8ef2a54-aa16-4e0e-9e01-000a2c94bd7f" width="600" height="400/>
 
 
 ## 노드 구성
@@ -185,3 +192,17 @@ msg.topic=msg.topic+"VALUES("+sensor+",\'"+temp_c+"\'"+",\'"+temp_f+"\'"+",\'"+h
 return msg;
 
 ```
+
+### 노드 연결
+
+* 위에서 설정한 노드들을 다음과 같이 배치해준다.
+
+<img src="https://github.com/user-attachments/assets/7bf1d1b6-9ed4-4b41-adf2-2c99b3ce5a39" width="500" height="400"/>
+
+## 실습 결과
+
+* truncate collect_data 로 테이블을 비워주고 
+
+select * from collect_data 로 DB를 불러왔다.
+
+<img src="https://github.com/user-attachments/assets/048624a3-f43a-48a1-be31-3fab2ef138b4" width="700" height="500"/>
