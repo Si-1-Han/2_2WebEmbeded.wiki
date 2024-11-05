@@ -37,9 +37,9 @@ pip install opencv-python==4.5.3.56
 v4l2-ctl --list devices
 ```
 
-<image src="https://github.com/user-attachments/assets/ee20b2de-d5ad-46b3-b34f-f97c375e2301" height="400" weight="600">
+<img src="https://github.com/user-attachments/assets/ee20b2de-d5ad-46b3-b34f-f97c375e2301" width="600" height="400">
 
-
+> 따라서 장치에 연결된 카메라는 **/dev/video0** 이다.
 
 
 
