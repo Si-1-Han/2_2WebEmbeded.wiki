@@ -41,6 +41,8 @@ v4l2-ctl --list devices
 
 > 따라서 장치에 연결된 카메라는 **/dev/video0** 이다.
 
+---
+
 ## Node-Red 실습
 
 * 다음 Node 를 인스톨한다.
@@ -55,9 +57,13 @@ v4l2-ctl --list devices
 
 <img src="https://github.com/user-attachments/assets/7b78d9a3-3633-42cc-92ef-cf0a0cd9c4f1" width="600" height="200">
 
+---
+
 ### Node 구성
 
 <img src="https://github.com/user-attachments/assets/44f7ba20-26fa-4e54-8a44-34af4463bf74" width="600" height="400">
+
+---
 
 ### Node 설명
 
@@ -77,10 +83,32 @@ v4l2-ctl --list devices
 
 <img src="https://github.com/user-attachments/assets/39606adc-8045-48bd-abaa-5aa4608cecbc" width="500" height="350">
 
+* base64 Node
 
+<img src="https://github.com/user-attachments/assets/0f98653a-387a-4bbd-bbd1-5941f53a25b5" width="500" height="350">
 
+* output template Node
 
+> Syntax Highlight: HTML 
+
+```HTML
+<img src="data:image/jpeg; base64, {{payload}}" alt="Image" style="max-width: 100%;">
+```
+
+* dashboard template Node
+
+<img src="https://github.com/user-attachments/assets/6ffc90a3-545c-4dc1-8506-69118d2e973c" width="500" height="600">
+
+```HTML
+<div ng-bind-html="msg.payload"></div>
+```
+
+* dashboard Layout
+
+<img src="https://github.com/user-attachments/assets/9b24fa6e-b526-48bf-afca-bca37bf45b96" width="300" height="300">
+
+---
 
 ### DashBoard 출력 결과
 
-<img src="https://github.com/user-attachments/assets/64fcb01a-1282-4368-b076-bd795fe768b0" width="600" height="400">
+<img src="https://github.com/user-attachments/assets/64fcb01a-1282-4368-b076-bd795fe768b0" width="1000" height="600">
