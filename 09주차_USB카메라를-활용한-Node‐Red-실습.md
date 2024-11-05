@@ -37,7 +37,7 @@ pip install opencv-python==4.5.3.56
 v4l2-ctl --list devices
 ```
 
-![카메라usb 번호](https://github.com/user-attachments/assets/ee20b2de-d5ad-46b3-b34f-f97c375e2301)
+<image src="https://github.com/user-attachments/assets/ee20b2de-d5ad-46b3-b34f-f97c375e2301" height="400" weight="600">
 
 
 
