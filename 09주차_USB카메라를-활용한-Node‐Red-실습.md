@@ -41,9 +41,46 @@ v4l2-ctl --list devices
 
 > 따라서 장치에 연결된 카메라는 **/dev/video0** 이다.
 
+## Node-Red 실습
+
+* 다음 Node 를 인스톨한다.
+
+<img src="https://github.com/user-attachments/assets/423b4458-7f51-44a1-ae32-893390ae895a" width="600" height="120">
+
+<img src="https://github.com/user-attachments/assets/291c10c3-d174-41fe-aa91-dff8ad8bf72d" width="600" height="120">
+
+* 위 Node 를 인스톨하면 해당 블럭들이 활성화된다.
+
+<img src="https://github.com/user-attachments/assets/97d00180-0962-47bf-896d-098072abd630" width="600" height="200">
+
+<img src="https://github.com/user-attachments/assets/7b78d9a3-3633-42cc-92ef-cf0a0cd9c4f1" width="600" height="200">
+
+### Node 구성
+
+<img src="https://github.com/user-attachments/assets/44f7ba20-26fa-4e54-8a44-34af4463bf74" width="600" height="400">
+
+### Node 설명
+
+* Gauge Node
+
+<img src="https://github.com/user-attachments/assets/049a4a51-0bb2-4db2-8ad9-807de02ee745" width="300" height="440">
+
+* Chart Node
+
+<img src="https://github.com/user-attachments/assets/11c75ed8-ac65-4dcf-8bff-8f0afbeb4cdd" width="300" height="440">
+
+* image preview Node
+
+<img src="https://github.com/user-attachments/assets/903bf76c-3691-400a-becb-5714bb4f3ff9" width="300" height="440">
+
+* usbcamera Node
+
+<img src="https://github.com/user-attachments/assets/39606adc-8045-48bd-abaa-5aa4608cecbc" width="500" height="350">
 
 
 
 
 
+### DashBoard 출력 결과
 
+<img src="https://github.com/user-attachments/assets/64fcb01a-1282-4368-b076-bd795fe768b0" width="600" height="400">
