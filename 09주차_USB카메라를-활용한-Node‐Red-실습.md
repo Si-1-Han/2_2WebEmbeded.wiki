@@ -24,7 +24,20 @@ source tflite_env/bin/activate
 sudo apt install fswebcam
 ```
 
+* 미디어 장치를 처리하기 위한 패키지 v4l-utils와 OpenCv 패키지를 가져온다.
 
+```Linux
+sudo apt-get install v4l-utils
+pip install opencv-python==4.5.3.56
+```
+
+* 다음 명령어를 입력하여 fswebcam로 내 장치에 연결된 카메라를 검색한다. 인식에 성공하면 아래와 같은 내용이 출력된다.
+
+```Linux
+v4l2-ctl --list devices
+```
+
+![카메라usb 번호](https://github.com/user-attachments/assets/ee20b2de-d5ad-46b3-b34f-f97c375e2301)
 
 
 
