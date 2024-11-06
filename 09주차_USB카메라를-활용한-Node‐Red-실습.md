@@ -133,11 +133,37 @@ v4l2-ctl --list devices
 
 - Raspberry pi 4
 
+<img src="https://github.com/user-attachments/assets/8b2856c1-1c6b-40c6-9515-4775d9b3364a" width="500" height="250">
+
+***
+
+
 - Sound Sensor KY-037
+
+> RPi.GPIO Library 사용
+
+<img src="https://github.com/user-attachments/assets/40c38c57-8e56-45ef-94f1-ad7233dac520" width="500" height="250">
+
+***
 
 - RGB LEDs
 
+> RPi.GPIO Library 사용
+
+<img src="https://github.com/user-attachments/assets/2d05bbcc-cdd8-4ea5-91f0-778e6c55fbce" width="400" height="500">
+
+***
+
 - Buttons with 2 X pin-socket Jumper wires
+
+> RPi.GPIO Library 사용
 
 <img src="https://github.com/user-attachments/assets/d6b76c3c-b78b-4dd5-8d85-e227bb8b03e6" width="300" height="500">
 
+***
+
+- USB Camera for Raspberry Pi 3/2/B/B+
+
+> fswebcam package 사용
+
+<img src="https://github.com/user-attachments/assets/1c6f4457-61fc-42e0-a806-4723e1d01bdc" width="500" height="300">
