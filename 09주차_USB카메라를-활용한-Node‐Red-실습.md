@@ -112,3 +112,32 @@ v4l2-ctl --list devices
 ### DashBoard 출력 결과
 
 <img src="https://github.com/user-attachments/assets/64fcb01a-1282-4368-b076-bd795fe768b0" width="1000" height="600">
+
+---
+
+# 개별프로젝트 - 전자 초인종 제작
+
+## 개요
+
+* 택배, 혹은 배달 등을 수령할 시 당장 문을 열 수 없는 상황이거나 부재중일 때 일정 레벨 이상의 소리를 감지하여 자동으로 사진을 찍어 저장하며, DB를 활용하여 해당 자료를 집 주인에게 넘겨주는 기능을 담을 계획이다.
+
+## 기능
+
+* 문 밖에서 확인 가능한 부재중 / 대기중 의 2가지 상태를 표시하며, 집 내부에서 버튼을 누를 때마다 상태가 전환된다.
+
+* 카메라 장치는 문 너머에 설치하며, 일정 수치 이상의 소리를 감지하거나 문 밖에서 버튼을 눌렀을 때 반응하여 사진을 찍는다.
+
+* 부재중일 시 발생한 일은 DB에 저장되어 정해진 수신자에게 송신된다.
+
+## 구성
+
+- Raspberry pi 4
+
+- Sound Sensor KY-037
+
+- RGB LEDs
+
+- Buttons with 2 X pin-socket Jumper wires
+
+<img src="https://github.com/user-attachments/assets/d6b76c3c-b78b-4dd5-8d85-e227bb8b03e6" width="300" height="500">
+
